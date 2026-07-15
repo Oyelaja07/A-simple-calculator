@@ -1,85 +1,144 @@
 # 🧮 Simple Python Calculator
 
-A beginner-friendly command-line calculator built with Python.
+A beginner-friendly Python calculator that performs basic arithmetic operations and validates user input.
 
-This calculator performs basic arithmetic operations and includes input validation to ensure users enter valid numbers and operators.
+---
 
-## Features
+## 📖 Project Description
+
+This project was created as part of my Python learning journey.
+
+The calculator allows users to perform basic arithmetic operations while ensuring that only valid numbers and operators are accepted.
+
+---
+
+## 🚀 Features
 
 - ➕ Addition
 - ➖ Subtraction
 - ✖️ Multiplication
 - ➗ Division
-- ✅ Input validation for numbers
-- ✅ Invalid operator detection
-- ✅ Division by zero handling
-- ✅ User-friendly error messages
+- ✅ Input validation
+- ⚠️ Invalid operator detection
+- 🔄 Runs continuously until stopped
 
-## Technologies Used
+---
+
+## 🛠️ Technologies Used
 
 - Python 3
 
-## How to Run
+---
 
-1. Clone the repository
+## 🧠 Python Concepts Practiced
 
-```bash
-git clone https://github.com/your-username/simple-python-calculator.git
+- Variables
+- Functions
+- User Input
+- While Loops
+- If...Else Statements
+- Input Validation
+- Arithmetic Operators
+- Comparison Operators
+
+---
+
+## 📂 Project Structure
+
+```
+A-simple-calculator/
+│
+├── calculator.py
+├── README.md
+├── LICENSE
+└── .gitignore
 ```
 
-2. Navigate into the project folder
+---
+
+## ▶️ How to Run
+
+Clone this repository:
 
 ```bash
-cd simple-python-calculator
+git clone https://github.com/Oyelaja07/A-simple-calculator.git
 ```
 
-3. Run the program
+Open the project folder:
+
+```bash
+cd A-simple-calculator
+```
+
+Run the program:
 
 ```bash
 python calculator.py
 ```
 
-## Example
+---
+
+## 💻 Example Output
 
 ```
-Enter first number: 20
-Enter operator (+, -, *, /): *
-Enter second number: 5
+Enter first number: 15
+Enter operator: +
+Enter second number: 25
 
-Answer = 100
+Result: 40
 ```
 
-### Invalid Input
+If an invalid operator is entered:
+
+```
+Enter operator: %
+Invalid operator
+```
+
+If letters are entered instead of numbers:
 
 ```
 Enter first number: hello
-Enter operator: x
-Enter second number: world
 
-Errors:
-- First number must be a number.
-- Second number must be a number.
-- Operator must be +, -, * or /
+Please enter numbers only.
 ```
 
-## What I Learned
+---
 
-While building this project, I learned:
+## 💡 Future Improvements
 
-- Python functions
-- Conditional statements (`if`, `elif`, `else`)
-- Loops
-- Exception handling (`try` and `except`)
-- Input validation
-- Writing clean and readable code
+- Allow decimal numbers
+- Add exponent calculation
+- Add square root operation
+- Add percentage calculations
+- Build a graphical user interface (GUI)
 
-## Future Improvements
+---
 
-- Keep the calculator running until the user chooses to quit.
-- Save calculation history.
-- Add scientific operations.
-- Build a graphical user interface (GUI) using Tkinter.
+## 📚 What I Learned
 
+This project helped me practice:
+
+- Creating functions
+- Validating user input
+- Using loops
+- Writing conditional statements
+- Building a command-line application
+- Organizing a Python project on GitHub
+
+---
+
+## 👨‍💻 Author
+
+**Uthman Oyelaja**
+
+GitHub: https://github.com/Oyelaja07
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
 ## Author
 
 **oyelaja umar ishola**

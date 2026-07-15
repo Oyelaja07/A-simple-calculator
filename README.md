@@ -130,7 +130,7 @@ This project helped me practice:
 
 ## 👨‍💻 Author
 
-**Uthman Oyelaja**
+**Umar Oyelaja**
 
 GitHub: https://github.com/Oyelaja07
 
